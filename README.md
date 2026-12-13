@@ -97,3 +97,5 @@ flowchart TB
 当前标准计算类型包括静态计算、原子参照及固定胞 fresh/warm 弛豫，范围与工具边界见[标准流程](docs/standard_workflow.md)。实际运行需要自己的 VASP 部署与启动适配；科学接受需要研究者结合证据判断。验证覆盖与限制见[使用指南](docs/getting_started.md#验证贡献与许可)。
 
 **许可：本仓库尚未指定许可证。** 使用与再分发前请向维护者确认授权；第三方软件遵守各自许可。
+
+[Paired evidence v1](docs/paired-exchange.md) 支持独立导出、双向本地请求与回读。项目绑定保留在安装目录之外。

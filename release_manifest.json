@@ -16,11 +16,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "5ce84cd470233f2df1c1922d8b62ce463171075a4e2fa25efc769ea919702f59"
+      "sha256": "7ba38a6081efaee2573ceb184a8a2405935fa44c85ae0a89759b99e235047764"
     },
     {
       "path": "SKILL.md",
-      "sha256": "3e17bc5deaef091af7d835d7efe76c285d01a349ad6968709aa549d7f65d8970"
+      "sha256": "4dc809c08305b459625daea8b9655047dd05529124adebc3ffa2f19258f3f84c"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -625,6 +625,22 @@
     {
       "path": "tools/workflow_metrics.py",
       "sha256": "77f09cb09c9e32726ae533057d0a1fa7e973132919028837d6d611b3a62d7d17"
+    },
+    {
+      "path": "tools/paired_exchange.py",
+      "sha256": "d254d65c315a4232f67e727bcc1bd6085734cd34fb022113f26d56f0ca740fc1"
+    },
+    {
+      "path": "tests/test_paired_exchange.py",
+      "sha256": "aced3c0ac43bf0e2a7304c52f605bd48f980b3e8d29ffe7c6b14f08850b7020f"
+    },
+    {
+      "path": "docs/paired-exchange.md",
+      "sha256": "b097b8fae195434d6e704f2816efca48744cd3ce276e9775c285950c7396ca84"
+    },
+    {
+      "path": "templates/paired-binding.example.json",
+      "sha256": "99b9eb96d1f4fba6bd0ce5634ef6a936c0fb78d1422d271941586e9353e9e612"
     }
   ]
 }
