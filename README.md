@@ -1,5 +1,7 @@
 # DFT Workflow Skill
 
+可选装 [materials-workflow](https://github.com/kardson/materials-workflow-skill) 作为材料研究统一入口，按需组合文献检索、DFT 参考数据和分子动力学复核。按其安装说明将技能放在同级目录。本技能仍可独立使用，安装不会产生工作区绑定或授予计算权限。
+
 **使用 AI agent 开展 VASP DFT 模拟计算的工作流，现在以 `vasp-dft-workflow` skill 提供。**
 
 **当前标准范围：静态计算、原子参照及固定胞 fresh/warm 弛豫；无外场、无 SOC。** 其他方法需先讨论支持边界和新增验证。
