@@ -16,11 +16,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "bc647bba43559e24f9dec691115ca51d98e936e1e66a51f6c958d8e3b6512ae4"
+      "sha256": "6e2e0ab7068d89c04ec40ec4de84c04360b65a5c8226505f85b7f2478999e20e"
     },
     {
       "path": "SKILL.md",
-      "sha256": "4dc809c08305b459625daea8b9655047dd05529124adebc3ffa2f19258f3f84c"
+      "sha256": "280f7b5e793cf90fb9cecec60239925db62cdfd428220d7908fbbf7e52848c1c"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -124,7 +124,7 @@
     },
     {
       "path": "docs/standard_workflow.md",
-      "sha256": "ff4fceecb70008d7656deec1dc950fdf4362ea8432fee444ae32ef23b0ea2149"
+      "sha256": "b47995629a203d6dc27afbb09032e4374d728a934aa33294a7fab7b3789d4694"
     },
     {
       "path": "docs/task_resume.md",
